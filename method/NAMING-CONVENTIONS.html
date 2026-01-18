@@ -1,0 +1,221 @@
+# NAMING-CONVENTIONS.md
+**Reconstructing My Reality (RMR)**
+
+---
+
+## Purpose
+
+This document defines **naming conventions** for files and folders in the RMR repository.
+
+Its goals are to:
+- Encode epistemic intent directly into filenames
+- Reduce ambiguity about how seriously a document should be treated
+- Prevent exploratory work from masquerading as conclusions
+- Enable continuity across time and AI instantiations
+- Support disciplined hypothesis-driven inquiry
+
+Naming is not cosmetic.  
+Naming is part of the method.
+
+---
+
+## Folder Naming Conventions
+
+### General Rule
+- **All folder names are lowercase**
+- Folder names encode **function**, not content
+
+Lowercase folders signal infrastructure rather than argument.
+
+### Canonical Folders
+
+/docs ← Active thinking and exploration
+/state ← Authoritative project state
+/method ← Rules, roles, and constraints
+/archive ← Retired or superseded material
+
+
+If a document’s *function* changes, it should move folders rather than be renamed.
+
+---
+
+## File Naming Conventions (High-Level)
+
+Files fall into three broad categories:
+
+1. **Foundational / Binding files**
+2. **Active working documents**
+3. **Snapshot / milestone documents**
+
+Each category uses a different naming strategy.
+
+---
+
+## 1. Foundational / Binding Files
+
+These files define constraints, posture, or state.
+
+### Naming Rules
+- **ALL CAPS**
+- **No version numbers**
+- **Few in number**
+- **Edited deliberately**
+
+Examples:
+README.md
+STATE.md
+RESEARCH-CHARTER.md
+SYSTEM-INSTRUCTIONS.md
+INTERFACE-PROTOCOL.md
+COMMAND-REFERENCE.md
+NAMING-CONVENTIONS.md
+
+
+ALL CAPS signal:
+> “This file constrains other files.”
+
+If there is conflict between a foundational file and a working document, the foundational file takes precedence.
+
+---
+
+## 2. Active Working Documents (`/docs/`)
+
+Active documents encode **epistemic intent via prefixes**.
+
+These files are expected to change.
+
+### Prefix-Based Naming System
+
+#### `H#-` — Hypothesis Spine Documents
+Canonical, slow-moving, load-bearing documents.
+
+Purpose:
+- Represent the current form of a working hypothesis
+- Integrate tested insights
+- Explicitly bracket unresolved questions
+
+Rules:
+- Few in number
+- Updated intentionally
+- Must align with `STATE.md`
+
+Examples:
+H1-Meaning-Constraint.md
+H2-GTB-Orthogonality.md
+H3-Unity-Question.md
+
+
+---
+
+#### `EXP-` — Exploratory / Rabbit Trail Documents
+Free exploration without commitment.
+
+Purpose:
+- Chase ideas
+- Explore compatibility or tension
+- Record dead ends as well as insights
+
+Rules:
+- No obligation to resolve
+- No authority over hypotheses
+- May contradict each other
+- May be archived without guilt
+
+Examples:
+EXP-Process-Ontology.md
+EXP-Entropy-And-Order.md
+EXP-Information-Theory.md
+
+---
+
+#### `OBS-` — Observational / Phenomenological Documents
+Raw descriptive material.
+
+Purpose:
+- Record patterns, reactions, or phenomena
+- No theorizing or explanation allowed
+
+Examples:
+OBS-Beauty-And-Truth.md
+OBS-Moral-Disgust.md
+OBS-Propaganda-Reactions.md
+
+
+---
+
+#### `TEST-` — Stress Tests & Adversarial Critiques
+Documents designed to break hypotheses.
+
+Purpose:
+- Apply alternative worldviews
+- Identify failure modes
+- Pressure-test explanatory adequacy
+
+Examples:
+TEST-Strong-Materialism.md
+TEST-Nihilism.md
+TEST-Pragmatism.md
+
+---
+
+## 3. Snapshot / Milestone Documents
+
+These files represent **intentional conceptual snapshots**.
+
+### Naming Rules
+- Include explicit version numbers (`v1`, `v0.2`, etc.)
+- Version number signals epistemic milestone, not edit history
+- Git tracks edits; filenames track conceptual epochs
+
+Examples:
+Working-Hypothesis-v1.md
+Synthesis-v0.1.md
+Unity-Exploration-v0.md
+
+Snapshots should not be updated casually.
+If development resumes, create a new version or move the old one to `/archive/`.
+
+---
+
+## Archiving Conventions
+
+When a document is no longer active:
+- Move it to `/archive/`
+- Preserve original filename
+- Do not “clean it up” retroactively
+
+Archiving is **not deletion**.
+It is respectful retirement.
+
+---
+
+## Roles & Method Files
+
+Role definitions and methodological rules live under `/method/`.
+
+Examples:
+/method/roles/@Mentor.md
+/method/roles/@Philosopher.md
+/method/roles/@Materialist.md
+
+These files:
+- Are normative
+- Change rarely
+- Should not be duplicated elsewhere
+
+---
+
+## Guiding Principle
+
+> **Filenames encode epistemic intent.  
+> Folders encode functional role.**
+
+If naming feels ambiguous, it probably reflects ambiguity in thinking.
+
+When in doubt:
+- Default to `EXP-`
+- Let seriousness be earned later
+
+---
+
+## End of Naming Conventions
